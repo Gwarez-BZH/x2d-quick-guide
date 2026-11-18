@@ -7,6 +7,6 @@ A **free, three-page printable reference** for Bambu Lab X2D owners: materials, 
 
 The downloaded HTML works offline. Open it in a browser and use **Print / Save PDF** to print the three A4 pages.
 
-**Version:** v2.63 · **License:** MIT · **Publisher:** Gwarez-BZH
+**Version:** v2.65 · **License:** MIT · **Publisher:** Gwarez-BZH
 
 *Independent community guide; not affiliated with or endorsed by Bambu Lab. Product names and trademarks belong to their respective owners.*
