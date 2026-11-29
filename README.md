@@ -3,7 +3,8 @@
 A **free, three-page printable reference** for Bambu Lab X2D owners: materials, build plates, printing workflow, drying and troubleshooting.
 
 **[Read the guide online](https://gwarez-bzh.github.io/x2d-quick-guide/)**  
-**[Download the standalone HTML](https://github.com/Gwarez-BZH/x2d-quick-guide/releases/latest)**
+**[Download the standalone HTML](https://github.com/Gwarez-BZH/x2d-quick-guide/releases/latest)**  
+**[Deutsche Version online lesen](https://gwarez-bzh.github.io/x2d-quick-guide/de/)** (German translation, `de/index.html`)
 
 The downloaded HTML works offline. Open it in a browser and use **Print / Save PDF** to print the three A4 pages.
 
